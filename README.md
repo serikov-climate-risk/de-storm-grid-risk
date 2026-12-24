@@ -71,7 +71,7 @@ Expected annual cost (reinforcement plus lost load), MEUR per year; costs illust
 Forced outages of German transmission assets from the ENTSO-E Transparency Platform, September 2020 to 2025 (176 forced outages; the platform holds forced outages only from September 2020), matched to the 100 storm events of that period.
 
 - Storm windows hold 12.5% of the forced outages and 14.4% of the days: no excess of outages during storms.
-- Ylenia/Zeynep (February 2022), the costliest event for the grid in the model, has no forced outage in the records (0.36 expected by chance); it ranks 15th by reported outages.
+- Ylenia/Zeynep (February 2022), the event with the most expected line failures in the model for that period, has no forced outage in the records (0.36 expected by chance); it ranks 15th by reported outages.
 - Across all 100 events the loss index is weakly related to the number of reported outages (Kendall 0.17, p 0.03); among the 30 strongest events there is no relation for any storm measure, and the top 5 events by model and by records share none.
 - So the open records hold no storm signal on the transmission level that could calibrate the fragility: reported forced outages are rare (about one in eleven ordinary winter days), and most storm damage happens in distribution grids. The fragility stays assumed (`results/entsoe_*.csv`).
 
